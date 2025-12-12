@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "918355431224",
+    "project_id": "device-streaming-344a284c",
+    "storage_bucket": "device-streaming-344a284c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918355431224:android:efae6d87aa204b06abbbcd",
+        "android_client_info": {
+          "package_name": "com.example.ria_aksesfiturdanmultimedia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCH0KFEwRWumLQ3hJjDbn290_4S3_SAiio"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
